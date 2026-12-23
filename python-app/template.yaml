@@ -42,7 +42,7 @@ spec:
       action: publish:github
       input:
         description: This is ${{ parameters.component_id }}
-        repoUrl: github.com?owner=charlesdev96&repo=${{parameters.component_id}}
+        repoUrl: github.com?owner=IDP-portal-udemy&repo=${{parameters.component_id}}
         protectDefaultBranch: false
         repoVisibility: public
 
