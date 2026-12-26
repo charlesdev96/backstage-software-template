@@ -180,3 +180,11 @@ argocd app list
 | Argo CD login fails in the pipeline | `ARGOCD_PASSWORD` was saved without decoding. Use the `base64 -d` command from step 5. |
 | `values.yaml` lost all its comments | Expected: `yq -Y` rewrites the file and drops comments. |
 | `kubectl: command not found` (available in `/snap/bin`) | `echo 'export PATH="$PATH:/snap/bin"' >> ~/.bashrc && source ~/.bashrc` |
+
+## To  login to Argocd terminal
+argocd login <host> --insecure --grpc-web --username admin
+ --password <password>
+
+ host can be argocd.test.com
+
+
